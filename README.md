@@ -6,15 +6,15 @@ These are self-directed demos and prototypes. They are not client engagements, p
 
 ## Small-business FAQ chatbot demo
 
-A loopback-only demo for fictional trades, hospitality and retail. It uses a local Ollama endpoint, includes simple safety guards, and does not collect or transmit customer enquiries. The included Python test file checks allergen and urgent-safety handling, prompt-injection blocking, and input validation. The tests were not run during this portfolio preparation.
+A loopback-only demo for fictional trades, hospitality and retail. It uses a local Ollama endpoint, includes simple safety guards, and does not collect or transmit customer enquiries. The included Python test file checks allergen and urgent-safety handling, prompt-injection blocking, and input validation. All four existing chatbot tests passed in the publication review.
 
 ## Quote calculator
 
-A standalone HTML/JavaScript calculator template for service estimates, with optional GST display and print support. It does not store or send quote data. Includes an existing JavaScript test file; no new test result is claimed here.
+A standalone HTML/JavaScript calculator template for service estimates, with optional GST display and print support. It does not store or send quote data. Its existing JavaScript check script passed in the publication review.
 
 ## Browser utilities
 
-The workbench includes a one-page site builder and local file converter. The included test files cover responsive/escaped website output and CSV/JSON/text conversion behavior. These are limited checks, not accessibility certification or broad security guarantees. No fresh test run was performed as part of this review.
+The workbench includes a one-page site builder and local file converter. The included check scripts cover responsive/escaped website output and CSV/JSON/text conversion behavior. These limited checks passed in the publication review; they are not accessibility certification or broad security guarantees.
 
 ## Fieldnote Work Queue — React, TypeScript, Node.js and PostgreSQL
 
@@ -26,4 +26,4 @@ See `work-queue/README.md` for setup and limits.
 
 ## Review and setup
 
-Before publishing, review each file for secrets and user-specific information and confirm rights to all included assets. No personal contact details are included. `LICENSE` grants MIT rights only to the original source and test code in the four project folders; it does not license the documentation or sample data. Third-party dependencies remain under their own licenses. All names and businesses in demos are fictional. Do not present them as customers.
+The publication review found no apparent credentials, personal contact details, customer records, or third-party asset files. `LICENSE` grants MIT rights only to the original source and test code in the four project folders; it does not license the documentation or sample data. Third-party dependencies remain under their own licenses. All names and businesses in demos are fictional. Do not present them as customers.
