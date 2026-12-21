@@ -1,0 +1,52 @@
+{
+  "plumber": {
+    "name": "Harbourlight Plumbing (fictional demo)",
+    "summary": "A sample plumbing business in Exampletown.",
+    "facts": [
+      {"topic": "Services", "answer": "The sample service list includes leak repairs, blocked drains, hot-water troubleshooting, and general plumbing maintenance."},
+      {"topic": "Service area", "answer": "The sample service area is Exampletown and nearby suburbs. Ask the owner to confirm whether a specific address is covered."},
+      {"topic": "Hours", "answer": "The sample office hours are Monday to Friday, 8 am to 5 pm. The demo does not confirm emergency or after-hours availability."},
+      {"topic": "Quotes and bookings", "answer": "The demo cannot quote, book, dispatch a plumber, or confirm availability. It can help prepare a question for the business owner."}
+    ]
+  },
+  "restaurant": {
+    "name": "Juniper & Ember (fictional demo)",
+    "summary": "A sample neighbourhood restaurant.",
+    "facts": [
+      {"topic": "Menu", "answer": "The sample menu includes seasonal vegetable plates, flatbread, roast chicken, and a rotating dessert. This is example content, not a live menu."},
+      {"topic": "Hours", "answer": "The sample opening hours are Tuesday to Sunday, 11:30 am to 9 pm. Monday is closed."},
+      {"topic": "Dietary needs", "answer": "The demo has no verified allergen or cross-contamination information. Guests should confirm dietary and allergy questions directly with restaurant staff."},
+      {"topic": "Reservations", "answer": "The demo cannot make or confirm reservations. It can help prepare a request for the restaurant."}
+    ]
+  },
+  "electrician": {
+    "name": "Greenline Electrical (fictional demo)",
+    "summary": "A sample residential electrical service.",
+    "facts": [
+      {"topic": "Services", "answer": "The sample service list includes lighting and outlet work, safety checks, and fault diagnosis."},
+      {"topic": "Service area", "answer": "The sample service area is Exampletown and nearby suburbs. Ask the owner to confirm a specific location."},
+      {"topic": "Hours", "answer": "The sample office hours are Monday to Friday, 8 am to 5 pm. The demo does not confirm emergency or after-hours availability."},
+      {"topic": "Quotes and bookings", "answer": "The demo cannot provide electrical advice, quotes, bookings, dispatch, or availability. Contact the business owner for a licensed assessment."}
+    ]
+  },
+  "mechanic": {
+    "name": "Southline Garage (fictional demo)",
+    "summary": "A sample independent vehicle workshop.",
+    "facts": [
+      {"topic": "Services", "answer": "The sample service list includes scheduled servicing, brake inspections, and diagnostic checks."},
+      {"topic": "Vehicles", "answer": "The demo does not have verified compatibility information for a particular make, model, or repair."},
+      {"topic": "Hours", "answer": "The sample workshop hours are Monday to Friday, 8 am to 5 pm."},
+      {"topic": "Quotes and bookings", "answer": "The demo cannot diagnose a vehicle, provide a quote, or book a repair. Ask the workshop to confirm details and availability."}
+    ]
+  },
+  "retailer": {
+    "name": "Fern & Found (fictional demo)",
+    "summary": "A sample homewares retailer.",
+    "facts": [
+      {"topic": "Products", "answer": "The sample catalogue includes ceramic mugs, linen tea towels, and small-batch candles."},
+      {"topic": "Delivery", "answer": "The demo has no live stock, shipping, or delivery information. Ask the retailer to confirm current availability and delivery options."},
+      {"topic": "Returns", "answer": "The demo has no verified returns policy. Ask the retailer for its current terms before buying."},
+      {"topic": "Orders", "answer": "The demo cannot access accounts, take orders or payments, or change an order. Contact the retailer directly for order assistance."}
+    ]
+  }
+}
