@@ -1,6 +1,8 @@
 # Nocturne — software demos and offline tools
 
-These are self-directed demos and prototypes. They are not client engagements, paid deployments, or evidence of employment. No customer data is included. The original projects are local Nocturne workbench files; this folder is a copy prepared for portfolio review and has not been published.
+**Public repository:** [AUV300/nocturne-developer-portfolio](https://github.com/AUV300/nocturne-developer-portfolio). Published as a portfolio of self-directed demos; it does not include the main Nocturne bot, earning systems, operational databases, credentials, or private projects.
+
+These are self-directed demos and prototypes. They are not client engagements, paid deployments, or evidence of employment. No customer data is included. This public repository is a portfolio copy; local Nocturne workbench files remain separate.
 
 ## Small-business FAQ chatbot demo
 
